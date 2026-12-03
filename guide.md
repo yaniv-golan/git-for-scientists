@@ -542,7 +542,7 @@ Steps to regenerate figures and analysis from code and data.
 4. [Git for Scientists](https://neurathsboat.blog/post/git-intro) — Neurath's Boat, 2019
 5. [Curating Research Assets: Git Version Control](https://journals.sagepub.com/doi/full/10.1177/2515245918754826) — Vuorre & Curley, 2018
 6. [Git Can Facilitate Greater Reproducibility in Science](https://pmc.ncbi.nlm.nih.gov/articles/PMC3639880/) — Ram, 2013
-7. [10 Tips for Collaborative Writing with LaTeX and GitHub](https://willfondrie.com/2024/02/10-tips-for-collaborative-writing-with-latex-and-github/) — Fondrie, 2024
+7. [10 Tips for Collaborative Writing with LaTeX and GitHub](https://wfondrie.com/2024/02/10-tips-for-collaborative-writing-with-latex-and-github/) — Fondrie, 2024
 8. [Introducing Cowork](https://claude.com/blog/cowork-research-preview) — Anthropic, 2026
 9. [Claude Code on Desktop](https://code.claude.com/docs/en/desktop) — Anthropic Documentation
 10. [Claude Code Overview](https://code.claude.com/docs/en/overview) — Anthropic Documentation
